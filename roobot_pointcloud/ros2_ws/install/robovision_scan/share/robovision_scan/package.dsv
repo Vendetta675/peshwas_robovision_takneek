@@ -1,0 +1,5 @@
+source;share/robovision_scan/local_setup.bash
+source;share/robovision_scan/local_setup.dsv
+source;share/robovision_scan/local_setup.ps1
+source;share/robovision_scan/local_setup.sh
+source;share/robovision_scan/local_setup.zsh

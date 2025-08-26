@@ -1,0 +1,32 @@
+[0.010s] Invoking command in '/home/gouravk24/ros2_ws/build/robovision_scan': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/gouravk24/ros2_ws/src/robovision_scan -DCMAKE_INSTALL_PREFIX=/home/gouravk24/ros2_ws/install/robovision_scan
+[0.143s] -- The C compiler identification is GNU 11.4.0
+[0.245s] -- The CXX compiler identification is GNU 11.4.0
+[0.260s] -- Detecting C compiler ABI info
+[0.335s] -- Detecting C compiler ABI info - done
+[0.342s] -- Check for working C compiler: /usr/lib/ccache/cc - skipped
+[0.343s] -- Detecting C compile features
+[0.343s] -- Detecting C compile features - done
+[0.347s] -- Detecting CXX compiler ABI info
+[0.427s] -- Detecting CXX compiler ABI info - done
+[0.436s] -- Check for working CXX compiler: /usr/lib/ccache/c++ - skipped
+[0.436s] -- Detecting CXX compile features
+[0.436s] -- Detecting CXX compile features - done
+[0.442s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.819s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[0.924s] -- Found rclpy: 3.3.17 (/opt/ros/humble/share/rclpy/cmake)
+[0.925s] -- Found xacro: 2.0.13 (/opt/ros/humble/share/xacro/cmake)
+[0.993s] -- Configuring done
+[0.996s] -- Generating done
+[0.998s] -- Build files have been written to: /home/gouravk24/ros2_ws/build/robovision_scan
+[1.003s] Invoked command in '/home/gouravk24/ros2_ws/build/robovision_scan' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/gouravk24/ros2_ws/src/robovision_scan -DCMAKE_INSTALL_PREFIX=/home/gouravk24/ros2_ws/install/robovision_scan
+[1.004s] Invoking command in '/home/gouravk24/ros2_ws/build/robovision_scan': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/gouravk24/ros2_ws/build/robovision_scan -- -j8 -l8
+[1.052s] Invoked command in '/home/gouravk24/ros2_ws/build/robovision_scan' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/gouravk24/ros2_ws/build/robovision_scan -- -j8 -l8
+[1.064s] Invoking command in '/home/gouravk24/ros2_ws/build/robovision_scan': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/gouravk24/ros2_ws/build/robovision_scan
+[1.072s] -- Install configuration: ""
+[1.072s] [31mCMake Error at cmake_install.cmake:46 (file):
+[1.072s]   file INSTALL cannot find
+[1.072s]   "/home/gouravk24/ros2_ws/src/robovision_scan/scripts/circle_scanner.py": No
+[1.072s]   such file or directory.
+[1.072s] 
+[1.072s] [0m
+[1.074s] Invoked command in '/home/gouravk24/ros2_ws/build/robovision_scan' returned '1': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/gouravk24/ros2_ws/build/robovision_scan

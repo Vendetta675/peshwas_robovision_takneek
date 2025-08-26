@@ -1,0 +1,6 @@
+Invoking command in '/home/gouravk24/ros2_ws/build/robovision_scan': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/gouravk24/ros2_ws/src/robovision_scan -DCMAKE_INSTALL_PREFIX=/home/gouravk24/ros2_ws/install/robovision_scan
+Invoked command in '/home/gouravk24/ros2_ws/build/robovision_scan' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/gouravk24/ros2_ws/src/robovision_scan -DCMAKE_INSTALL_PREFIX=/home/gouravk24/ros2_ws/install/robovision_scan
+Invoking command in '/home/gouravk24/ros2_ws/build/robovision_scan': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/gouravk24/ros2_ws/build/robovision_scan -- -j8 -l8
+Invoked command in '/home/gouravk24/ros2_ws/build/robovision_scan' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/gouravk24/ros2_ws/build/robovision_scan -- -j8 -l8
+Invoking command in '/home/gouravk24/ros2_ws/build/robovision_scan': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/gouravk24/ros2_ws/build/robovision_scan
+Invoked command in '/home/gouravk24/ros2_ws/build/robovision_scan' returned '1': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/gouravk24/ros2_ws/build/robovision_scan
